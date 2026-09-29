@@ -1,0 +1,11 @@
+#include ‹iostream›
+#include ‹string> using namespace std;
+int main() {
+string emri = "Filan Fisteku";
+char gjinia = 'M';
+int mosha = 15;
+string shkolla = "OK 11 Marsi";
+double notaMesatare = 4.5;
+cout ‹ "Une jam " « emri « "." « endl; cout ‹< "Jam " ‹ mosha « " vjeq." « endl; cout ‹ "Jam ne Shkollen " « shkolla « "." « endl; cout « "Nota ime mesatare eshte " « notaMesatare «< "." « end]
+return 0;
+}
